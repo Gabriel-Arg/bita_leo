@@ -82,5 +82,13 @@ const publicaciones = [
         subtitulo: 'Reconstruir es solo el comienzo',
         enlace: 'Reflexiones/nehemias-11al13.html',
         imagen: ''
+    },
+    {
+        grupo: 'Ester',
+        capitulo: 'Capítulos 1 y 2',
+        titulo: 'Caminando cerca',
+        subtitulo: 'Hay amores que no se abandonan',
+        enlace: 'Reflexiones/ester-1y2.html',
+        imagen: ''
     }
 ];
