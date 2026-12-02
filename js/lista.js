@@ -20,8 +20,14 @@ const listaGrupos = document.getElementById('lista_grupos');
 let listaActual = publicaciones;
 let paginaActual = 1;
 
-// El grupo elegido en el menú ('' significa "todos")
+// Si la dirección trae ?grupo=Ester, arrancamos mostrando solo ese grupo
+const parametros = new URLSearchParams(window.location.search);
+const grupoPedido = parametros.get('grupo');
 let grupoActual = '';
+
+if (grupoPedido && publicaciones.some(function (pub) { return pub.grupo === grupoPedido; })) {
+    grupoActual = grupoPedido;
+}
 
 // Cuántas páginas hay para la lista que se está mostrando
 function totalPaginas() {
@@ -242,4 +248,4 @@ document.addEventListener('keydown', function (evento) {
 
 // Al cargar la página: armamos el panel y mostramos la primera página
 dibujarMenu();
-mostrarPagina(1);
+filtrar();

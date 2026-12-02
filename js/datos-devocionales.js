@@ -83,12 +83,20 @@ const publicaciones = [
         enlace: 'Reflexiones/nehemias-11al13.html',
         imagen: ''
     },
-    {
+        {
         grupo: 'Ester',
         capitulo: 'Capítulos 1 y 2',
         titulo: 'Caminando cerca',
         subtitulo: 'Hay amores que no se abandonan',
         enlace: 'Reflexiones/ester-1y2.html',
+        imagen: ''
+    },
+    {
+        grupo: 'Ester',
+        capitulo: 'Capítulos 3 y 4',
+        titulo: 'Quién sabe',
+        subtitulo: 'La ayuda llegará de "HaMakom"',
+        enlace: 'Reflexiones/ester-3y4.html',
         imagen: ''
     }
 ];
