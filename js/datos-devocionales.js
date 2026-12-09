@@ -91,12 +91,20 @@ const publicaciones = [
         enlace: 'Reflexiones/ester-1y2.html',
         imagen: ''
     },
-    {
+        {
         grupo: 'Ester',
         capitulo: 'Capítulos 3 y 4',
         titulo: 'Quién sabe',
         subtitulo: 'La ayuda llegará de "HaMakom"',
         enlace: 'Reflexiones/ester-3y4.html',
+        imagen: ''
+    },
+    {
+        grupo: 'Ester',
+        capitulo: 'Capítulos 5 y 6',
+        titulo: 'Nuestra paz',
+        subtitulo: '¿En las manos de quién está?',
+        enlace: 'Reflexiones/ester-5y6.html',
         imagen: ''
     }
 ];
