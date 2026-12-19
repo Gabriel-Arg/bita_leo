@@ -99,12 +99,20 @@ const publicaciones = [
         enlace: 'Reflexiones/ester-3y4.html',
         imagen: ''
     },
-    {
+        {
         grupo: 'Ester',
         capitulo: 'Capítulos 5 y 6',
         titulo: 'Nuestra paz',
         subtitulo: '¿En las manos de quién está?',
         enlace: 'Reflexiones/ester-5y6.html',
+        imagen: ''
+    },
+    {
+        grupo: 'Ester',
+        capitulo: 'Capítulos 7 y 8',
+        titulo: 'Llegó la hora',
+        subtitulo: 'Es momento de decir las cosas y tomar decisiones',
+        enlace: 'Reflexiones/ester-7y8.html',
         imagen: ''
     }
 ];
